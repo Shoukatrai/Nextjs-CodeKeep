@@ -115,7 +115,7 @@ export const metadata: Metadata = {
     title: "CodeKeep – Manage Your Code Snippets Smarter",
     description:
       "A Next.js + Prisma project to store, edit, and manage code snippets with client/server rendering, caching, and SEO.",
-    url: "https://CodeKeep.vercel.app",
+    url: "https://nextjs-code-keep.vercel.app/",
     siteName: "CodeKeep",
     images: [
       {
